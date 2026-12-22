@@ -31,7 +31,7 @@ Urban areas face problems such as potholes, garbage accumulation, water leakage 
 Week 1 – Planning and Repository Setup.
 
 ## Developer
-Aditya Kumar
+Animesh Kumar
 
 ## Internship ID
 TBI-26200168
