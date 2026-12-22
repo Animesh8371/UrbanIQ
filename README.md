@@ -21,6 +21,7 @@ Urban areas face problems such as potholes, garbage accumulation, water leakage 
 - Database: PostgreSQL
 - AI: Gemini Vision API
 - Maps: Leaflet and OpenStreetMap
+- Styling: Tailwind CSS
 
 ## User Roles
 1. Citizen
@@ -35,3 +36,6 @@ Animesh Kumar
 
 ## Internship ID
 TBI-26200168
+
+## Setup
+Coming soon 
